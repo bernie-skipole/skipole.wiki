@@ -12,9 +12,7 @@ Which may need pip3 installing with
 
 apt-get install python3-pip
 
-Alternatively, if you want it raw, download the latest tar file and uncompress it in a directory of your choice.
-
-On extracting the tar file, you will have a directory called skipole, itself containing skipole - the python package you will be importing.
+Alternatively, if you want it raw, download the zip file of this repository and uncompress it in a directory of your choice. You will then have a directory called skipole, itself containing skipole - the python package you will be importing.
 
 You should ensure 'skipole' can by imported into your project by adding the top skipole directory to your Python Path, for example by starting your application with something like:
 

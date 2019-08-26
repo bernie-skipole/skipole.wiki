@@ -1,0 +1,17 @@
+**The Skipole Web Framework**
+
+Skipole is a framework for creating wsgi applications. The only dependency is Python3.
+
+`Introduction <Introduction>`_
+
+`Installation <Installation>`_
+
+`Command Line Options <Terminal/CommandLineOptions>`_
+
+`Code Introduction <Code/Introduction>`_
+
+`Web Introduction <Web/Introduction>`_
+
+`Serving the application <Servers/WebServing>`_
+
+`Development History <Development>`_

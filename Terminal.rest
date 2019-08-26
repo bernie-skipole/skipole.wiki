@@ -43,6 +43,6 @@ myproj.py is strongly commented so you should inspect it.
 
 Next topic:
 
-`Code Introduction <../Code/Introduction>`_
+`Code Introduction <Code/Introduction>`_
 
 `Back to the documentation index <Home>`_

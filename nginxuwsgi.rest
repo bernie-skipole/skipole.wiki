@@ -165,6 +165,6 @@ An alternative nginx configuration could be used if static CSS files and images 
 
 This causes nginx to serve the static files directly, without using uwsgi or the Python application.
 
-`Back to serving the application <WebServing>`_
+`Back to serving the application <Servers>`_
 
 `Back to the documentation index <Home>`_

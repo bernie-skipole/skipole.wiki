@@ -1,0 +1,51 @@
+**Installation**
+
+This program has no dependencies other than Python version 3.2 or above. It is available on Pypi so can be installed with:
+
+pip install skipole
+
+Please note skipole uses python3, currently on Debian systems this requires.
+
+pip3 install skipole
+
+Which may need pip3 installing with
+
+apt-get install python3-pip
+
+Alternatively, if you want it raw, download the latest tar file and uncompress it in a directory of your choice.
+
+On extracting the tar file, you will have a directory called skipole, itself containing skipole - the python package you will be importing.
+
+You should ensure 'skipole' can by imported into your project by adding the top skipole directory to your Python Path, for example by starting your application with something like:
+
+
+
+.. sourcecode:: python
+
+        skipole_package_location = "/path/to directory/containing/skipole"
+        if skipole_package_location not in sys.path:
+            sys.path.append(skipole_package_location)
+    
+
+ 
+**Upgrading**
+
+Assuming you have installed skipole using pip, to upgrade to the latest version:
+
+pip install --upgrade skipole
+
+Check you have the latest with:
+
+python3 -m skipole --version
+
+Then, for each of the locations where you are developing projects:
+
+python3 -m skipole /path/to/projectfiles
+
+This will cause the skiadmin and skis projects under projectfiles to be replaced with the latest versions.
+
+Next topic:
+
+`Command Line Options <Terminal/CommandLineOptions>`_
+
+`Back to the documentation index <Home>`_

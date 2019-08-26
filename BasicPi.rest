@@ -1,0 +1,114 @@
+**Simple serving for a Raspberry Pi**
+
+This method uses either the 'Waitress' Python web server or the wsgiref.simple_server, running as root.  Operating as root is not secure enough for Internet connection, but for a simple control project it may be suitable.
+
+Waitress is not available in the standard library, if you wish to use it you need to install it first:
+
+apt-get install python3-waitress
+
+As always skipole must be installed:
+
+pip install skipole
+
+Assuming your project is called 'myproj'.  
+
+Copy the projectfiles directory into /opt, creating directory:
+
+/opt/projectfiles/
+
+Ensure skiadmin is removed and myproj.py is edited with the following:
+
+If using wsgiref.simple_server:
+
+
+.. sourcecode:: python
+
+    from wsgiref.simple_server import make_server
+    httpd = make_server("", 80, application)
+    httpd.serve_forever()
+
+
+Or if using Waitress:
+
+
+.. sourcecode:: python
+
+    from waitress import serve
+    serve(application, host='0.0.0.0', port=80)
+
+
+(So 'application' is served on all interfaces with port 80)
+
+Give the directory and contents root ownership
+
+sudo chown -R root:root /opt/projectfiles
+
+Then create a file :
+
+/lib/systemd/system/myproj.service
+
+containing the following:
+
+.. sourcecode:: python
+
+    [Unit]
+    Description=My project description
+    After=multi-user.target
+
+    [Service]
+    Type=idle
+    ExecStart=/usr/bin/python3 /opt/projectfiles/myproj/code/myproj.py
+
+    Restart=on-failure
+
+    # Connects standard output to /dev/null
+    StandardOutput=null
+
+    # Connects standard error to journal
+    StandardError=journal
+
+    [Install]
+    WantedBy=multi-user.target
+
+
+Then set permissions of the file
+
+sudo chown root:root /lib/systemd/system/myproj.service
+
+sudo chmod 644 /lib/systemd/system/myproj.service
+
+
+Enable the service
+
+sudo systemctl daemon-reload
+
+sudo systemctl enable myproj.service
+
+This starts /opt/projectfiles/myproj/code/myproj.py on boot up.
+
+Useful functions to test the service:
+
+sudo systemctl start myproj
+
+sudo systemctl stop myproj
+
+sudo systemctl restart myproj
+
+sudo systemctl status myproj
+
+sudo systemctl disable myproj
+
+Display last lines of the journal
+
+sudo journalctl -n
+
+Display and continuously print the latest journal entries
+
+sudo journalctl -f
+
+
+The myproj web service is running in the background, with all logging output going to /dev/null.
+
+`Back to serving the application <Servers>`_
+
+`Back to the documentation index <Home>`_

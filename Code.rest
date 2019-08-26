@@ -82,6 +82,6 @@ Further information about the exceptions and their arguments can be found at:
 
 Next topic:
 
-`Web Introduction <../Web/Introduction>`_
+`Web Introduction <Web/Introduction>`_
 
-`Back to the documentation index <../Home>`_
+`Back to the documentation index <Home>`_

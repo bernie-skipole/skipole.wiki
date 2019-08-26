@@ -1,0 +1,48 @@
+Normally skipole is imported into your code like any Python package, however, it also provides a useful feature when run directly.
+
+To test this, run:
+
+python3 -m skipole --version
+
+Which should result in a string such as "3.0.0" being displayed.
+
+If this fails due to the package not yet being on your python path, then change your terminal session so your current directory is within the top skipole directory, and the skipole package will be available to you as it is now in your working directory. 
+
+You can now use:
+
+python3 -m skipole myproj /path/to/my/projectfiles
+
+You should replace 'myproj' with your preferred name for a new project.
+
+The /path/to/my/projectfiles should be to a directory where you will be developing your new project.
+
+The projectfiles directory will be created with your new project 'myproj' within it:
+
+...projectfiles/myproj/code/myproj.py
+
+...projectfiles/myproj/data/....
+
+...projectfiles/myproj/static/....
+
+As well as myproj, you will see two other projects automatically created:
+
+skis - a project serving needed javascript files, necessary for all projects
+
+skiadmin - a project used to help develop 'myproj'
+
+'myproj' is an optional argument. If not given then only the skis and skiadmin projects will be created.
+
+The path "/path/to/my/projectfiles" must be given, and is the path to a directory of your choice where you will develop your project. Multiple projects can be created in one 'projectfiles' directory, or you could have multiple such directories holding different projects.
+
+If the directory already exists, any existing skiadmin and skis projects will be overwritten, this facility is used to upgrade skis and skiadmin if a new version of skipole is installed.
+
+If myproj already exists in the directory, it will not be changed.
+
+myproj.py is strongly commented so you should inspect it.
+
+
+Next topic:
+
+`Code Introduction <../Code/Introduction>`_
+
+`Back to the documentation index <../Home>`_

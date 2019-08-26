@@ -45,4 +45,4 @@ Next topic:
 
 `Code Introduction <../Code/Introduction>`_
 
-`Back to the documentation index <../Home>`_
+`Back to the documentation index <Home>`_

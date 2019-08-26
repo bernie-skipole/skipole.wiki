@@ -1,0 +1,25 @@
+**skiadmin**
+
+Previous topics indicate how myproj.py would build an application, by defining start_call, submit_data and end_call, and then creating an instance of the skipole.WSGIApplication class.
+
+This application then had the 'skis' application added to provide needed files.
+
+The myproj.py generated for you by the skipole package then goes further, it adds the 'skiadmin' application, which is another wsgi application, which is used to create and add folders, template pages and the Responders which will call your submit_data function.
+
+It also runs the Python wsgiref.simple_server, so your new project can be viewed at http://localhost:8000 and administered at http://localhost:8000/skiadmin
+
+This requires myproj.py to be run, so try:
+
+python3 /path/to/my/projectfiles/myproj/code/myproj.py
+
+Then you will be able to view both your new project, and the admin pages in your browser
+
+However be VERY AWARE that when you come to deploy your application to a live system, you must remove the code which adds the skiadmin application.  This is well documented in myproj.py - but be sure to do it. The last thing you want is to allow anyone to run skiadmin!!
+
+For initial development it is necessary. You will see web pages giving you the options to create pages and contents, and these have themselves further help information which will not be repeated here.  On the top administration page there is a 'commit' button which saves any changes - these go to JSON files within your myproj/data directory, and hence your project can be built.  
+
+Next topic:
+
+`Serving the application <Servers/WebServing>`_
+
+`Back to the documentation index <Home>`_

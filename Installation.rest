@@ -30,7 +30,11 @@ If you have used pip, you should now be able to import skipole, however if you h
 
 Assuming you have installed skipole using pip, to upgrade to the latest version:
 
-pip install --upgrade skipole
+python3 -m pip install --upgrade skipole
+
+or
+
+python3 -m pip install --user --upgrade skipole
 
 Check you have the latest with:
 

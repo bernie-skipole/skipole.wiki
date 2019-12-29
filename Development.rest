@@ -2,6 +2,12 @@
 
 skipole development now moved from bitbucket/mercurial to github/git.
 
+3.5.9 - Further enhancements to skiadmin - template editing now allows cut, copy, paste and delete. Further Link widgets added.
+
+3.5.7 - Code cleanup with some further docs, and skilift now contains development_server(host, port, application)
+
+3.5.6 - On importing skipole interactively, the help(skipole) function gives information.
+
 3.5.3 - Defaults file can now be uploaded and downloaded.
 
 3.5.0 - Bugfix and Axis3 Widget added in SVGGraphs.

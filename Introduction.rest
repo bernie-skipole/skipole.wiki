@@ -2,7 +2,11 @@
 
 skipole.py is a framework for creating wsgi applications. It can be installed with:
 
-pip install skipole
+python3 -m pip install skipole
+
+or, if you are installing at a user level:
+
+python3 -m pip install --user skipole
 
 A web admin interface allows the developer to create web pages containing widgets.
 

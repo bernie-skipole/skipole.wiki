@@ -2,13 +2,13 @@
 
 This program has no dependencies other than Python version 3.2 or above. It is available on Pypi so can be installed with:
 
-pip install skipole
+python3 -m pip install skipole
 
-Please note skipole uses python3, currently on Debian systems this requires.
+or, if you are installing at a user level:
 
-pip3 install skipole
+python3 -m pip install --user skipole
 
-Which may need pip3 installing with
+Please note skipole uses python3, currently on Debian systems this may need pip3 installing with
 
 apt-get install python3-pip
 

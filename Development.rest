@@ -1,5 +1,7 @@
 **Versions**
 
+3.6.3 - Bugfixes, plus some widget enhancements
+
 3.6.1 - StarchartXY widget added to enable JSON updates of the chart.
 
 3.6.0 - starchart had lines field added

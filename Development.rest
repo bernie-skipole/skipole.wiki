@@ -1,6 +1,6 @@
 **Versions**
 
-3.7.1 - removed versions from javascript files
+3.7.1 - removed versions from javascript files, added progress bar widget
 
 3.6.5 - Some bugfixes, added audio widgets and recursive delete under edit folder.
 

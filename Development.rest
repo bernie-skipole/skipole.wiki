@@ -1,5 +1,7 @@
 **Versions**
 
+3.8.o - Some re-factoring, Responder SetCookies now accepts a list of cookie key, string, max-age, page_data has two extra fields added.
+
 3.7.4 - bugfixes.
 
 3.7.1 - removed versions from javascript files, added progress bar widget

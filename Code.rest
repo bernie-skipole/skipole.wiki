@@ -20,7 +20,7 @@ An instance is create by:
                                   url="/")
 
 
-Where 'PROJECTFILES' is the path to your projectfiles directory - this informs the object where the project JSON files can be found.
+Where 'PROJECTFILES' is the path to your projectfiles directory - this informs the object where the project JSON files can be found. The python file myproj.py itself can be moved to any location of your choice, as long as the PROJECTFILES variable above points to the data files directory.
 
 start_call, submit_data and end_call are four functions that you will provide, they are called during the progress of a call: 
 

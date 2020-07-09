@@ -22,7 +22,7 @@ To create a new project you would normally run:
 
 python3 -m skipole myproj /path/to/projectfiles
 
-You should replace 'myproj' with your preferred name for a new project. A projectfiles directory will be created with your new project 'myproj' and myproj.py within it.
+You should replace 'myproj' with your preferred name for a new project. A projectfiles directory will be created with your new project myproj.py, and several data directories within it. The project data directories contain static files you want to serve, and JSON files which define the dynamic pages and widgets to be served. These JSON files will be developed using skiadmin.
 
 The framework provides a 'skiadmin' facility allowing you to create template pages of various types (html, css and svg) and also 'Responders' which are script 'pages' which call your functions defined in myproj.py
 

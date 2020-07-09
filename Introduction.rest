@@ -39,7 +39,7 @@ Your Python functions called by the responders are described in greater detail w
 
 **Special features**
 
-As well a 'template' pages, JSON pages can be created and returned to the client browser. These can be used to update certain widget fields via javascript rather than refreshing entire pages.
+As well as 'template' pages, JSON pages can be created and returned to the client browser. These can be used to update certain widget fields via javascript rather than refreshing entire pages.
 
 Multiple 'responder page' types are available, to handle cookies and incoming data.
 

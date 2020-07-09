@@ -57,7 +57,7 @@ containing the following:
 
     [Service]
     Type=idle
-    ExecStart=/usr/bin/python3 /opt/projectfiles/myproj/code/myproj.py
+    ExecStart=/usr/bin/python3 /opt/projectfiles/myproj.py
 
     Restart=on-failure
 

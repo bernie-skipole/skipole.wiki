@@ -105,7 +105,7 @@ containing the following:
 
     [Service]
     Type=idle
-    ExecStart=/usr/bin/python3 /opt/projectfiles/skitest/code/skitest.py
+    ExecStart=/usr/bin/python3 /opt/projectfiles/skitest.py
 
     User=www-data
 
@@ -134,7 +134,7 @@ sudo systemctl daemon-reload
 
 sudo systemctl enable skitest.service
 
-This starts /opt/projectfiles/skitest/code/skitest.py on boot up.
+This starts /opt/projectfiles/skitest.py on boot up.
 
 Finally reboot - and calling your nginx server should result in your application being served.
 

@@ -84,7 +84,7 @@ sudo systemctl daemon-reload
 
 sudo systemctl enable myproj.service
 
-This starts /opt/projectfiles/myproj/code/myproj.py on boot up.
+This starts /opt/projectfiles/myproj.py on boot up.
 
 Useful functions to test the service:
 

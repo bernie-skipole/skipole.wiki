@@ -28,7 +28,7 @@ The framework provides a 'skiadmin' facility allowing you to create template pag
 
 The developer runs:
 
-python3 /path/to/projectfiles/myproj/code/myproj.py
+python3 /path/to/projectfiles/myproj.py
 
 then connects with a browser to localhost:8000 to view the project, and calls localhost:8000/skiadmin to open an administrative site to add and edit folders and pages.
 
@@ -45,9 +45,9 @@ Multiple 'responder page' types are available, to handle cookies and incoming da
 
 The script:
 
-/path/to/projectfiles/myproj/code/myproj.py
+/path/to/projectfiles/myproj.py
 
-Serves the application using the python standard library wsgiref.simple_server. Connecting to localhost:8000 will allow you to view the web site, and administer it at localhost:8000/skiadmin
+Serves the application using a version of the python standard library wsgiref.simple_server. Connecting to localhost:8000 will allow you to view the web site, and administer it at localhost:8000/skiadmin
 
 You should inspect the myproj.py file to view how it should be edited.
 

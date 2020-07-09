@@ -1,6 +1,6 @@
 **Your project Python code**
 
-The projectfiles directory containing project myproj should have been created as previously described. Within it you will be developing ...projectfiles/myproj/code/myproj.py
+The projectfiles directory containing project myproj should have been created as previously described. Within it you will be developing ...projectfiles/myproj.py
 
 myproj.py will already be set up to do most of the following work, but in summary, it needs to import the WSGIApplication class.
 
@@ -71,7 +71,7 @@ from skipole import FailPage, GoTo, ValidateError, ServerError
 
 Further information about the exceptions and their arguments can be found at:
 
-`FailPage(message = '', section='', widget='') <FailPage>`_
+`FailPage(message = '', section='', widget='', failpage=None) <FailPage>`_
 
 `GoTo(target, clear_submitted=False, clear_page_data=False) <GoTo>`_
 

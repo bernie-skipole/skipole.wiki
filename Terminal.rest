@@ -4,7 +4,7 @@ To test this, run:
 
 python3 -m skipole --version
 
-Which should result in a string such as "3.0.0" being displayed.
+Which should result in a string such as "4.0.1" being displayed.
 
 If this fails due to the package not yet being on your python path, then change your terminal session so your current directory is within the top skipole directory, and the skipole package will be available to you as it is now in your working directory. 
 
@@ -18,7 +18,7 @@ The /path/to/my/projectfiles should be to a directory where you will be developi
 
 The projectfiles directory will be created with your new project 'myproj' within it:
 
-...projectfiles/myproj/code/myproj.py
+...projectfiles/myproj.py
 
 ...projectfiles/myproj/data/....
 

@@ -22,7 +22,7 @@ To create a new project you would normally run:
 
 python3 -m skipole myproj /path/to/projectfiles
 
-You should replace 'myproj' with your preferred name for a new project. A projectfiles directory will be created with your new project myproj.py, and several data directories within it. The project data directories contain static files you want to serve, and JSON files which define the dynamic pages and widgets to be served. These JSON files will be developed using skiadmin.
+You should replace 'myproj' with your preferred name for a new project. A projectfiles directory will be created with your new project myproj.py, and several data directories within it. The project data directories contain static files you want to serve, and JSON files which define the dynamic pages and widgets to be served.
 
 The framework provides a 'skiadmin' facility allowing you to create template pages of various types (html, css and svg) and also 'Responders' which are script 'pages' which call your functions defined in myproj.py
 
@@ -30,7 +30,7 @@ The developer runs:
 
 python3 /path/to/projectfiles/myproj.py
 
-then connects with a browser to localhost:8000 to view the project, and calls localhost:8000/skiadmin to open an administrative site to add and edit folders and pages.
+then connects with a browser to localhost:8000 to view the project, and calls localhost:8000/skiadmin to open an administrative site to add and edit folders and pages. These created folder and pages are not actual HTML pages, but are definitions which will be saved to the project data JSON files.
 
 'pages' are of several types, the main ones being **template** and **responder** pages. Typically you populate the templates with widgets, and set up the responders to accept an incoming call, and then route data from the call to your own code. Your code sets data into a Python dictionary, which is set into a template page and returned to the caller.
 

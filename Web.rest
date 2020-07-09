@@ -6,11 +6,11 @@ This application then had the 'skis' application added to provide needed files.
 
 The myproj.py generated for you by the skipole package then goes further, it adds the 'skiadmin' application, which is another wsgi application, which is used to create and add folders, template pages and the Responders which will call your submit_data function.
 
-It also runs the Python wsgiref.simple_server, so your new project can be viewed at http://localhost:8000 and administered at http://localhost:8000/skiadmin
+It also runs a version of the Python wsgiref.simple_server, so your new project can be viewed at http://localhost:8000 and administered at http://localhost:8000/skiadmin
 
 This requires myproj.py to be run, so try:
 
-python3 /path/to/my/projectfiles/myproj/code/myproj.py
+python3 /path/to/my/projectfiles/myproj.py
 
 Then you will be able to view both your new project, and the admin pages in your browser
 

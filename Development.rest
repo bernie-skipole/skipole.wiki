@@ -1,5 +1,7 @@
 **Versions**
 
+4.0.1 - Project python file moved under projectfiles, skiadmin and skis code can be imported from skipole.
+
 3.8.1 - Further documentation done, FailPage exception accepts a failpage ident now documented, bug in widget Pin4 worked on.
 
 3.8.0 - Some re-factoring, Responder SetCookies now accepts a list of cookie key, string, max-age, page_data has two extra fields added.

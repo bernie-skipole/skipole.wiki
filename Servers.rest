@@ -4,9 +4,9 @@ Your deployment web server should have skipole installed.
 
 Once you have developed a project inside a 'projectfiles' directory, copy projectfiles to your target web server. Delete the skiadmin project - you will not be serving that. Edit 'myproj.py' so it creates the application, and adds the 'skis' application, but does not create the Python web server or adds skiadmin.
 
-For test purposes, this could be served by some web servers straight from the command line. Though you would have to put your ../projectfiles/myproj/code onto the Python path - something like:
+For test purposes, this could be served by some web servers straight from the command line. Though you would have to put your ../projectfiles onto the Python path - something like:
 
-export PYTHONPATH=${PYTHONPATH}:$HOME/projectfiles/myproj/code
+export PYTHONPATH=${PYTHONPATH}:$HOME/projectfiles
 
 
 And then the application created in myproj could be served, for example using gunicorn:

@@ -52,10 +52,7 @@ Before the application is ready, it needs to have the application from the 'skis
 
 .. sourcecode:: python
 
-    skis_code = os.path.join(PROJECTFILES, 'skis', 'code')
-    if skis_code not in sys.path:
-        sys.path.append(skis_code)
-    import skis
+    from skipole import skis
     skis_application = skis.makeapp(PROJECTFILES)
     application.add_project(skis_application, url='/lib')
 

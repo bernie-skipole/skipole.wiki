@@ -48,7 +48,7 @@ containing the following:
 
     [Service]
     Type=idle
-    ExecStart=/usr/bin/python3 /opt/projectfiles/myproj/code/myproj.py
+    ExecStart=/usr/bin/python3 /opt/projectfiles/myproj.py
 
     User=www-data
 
@@ -77,7 +77,7 @@ sudo systemctl daemon-reload
 
 sudo systemctl enable myproj.service
 
-This starts /opt/projectfiles/myproj/code/myproj.py on boot up.
+This starts /opt/projectfiles/myproj.py on boot up.
 
 edit the pound cfg file at /etc/pound/pound.cfg to read:
 

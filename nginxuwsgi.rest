@@ -67,8 +67,8 @@ So create the following skitest.ini file under /etc/uwsgi/apps-available
 
     [uwsgi]
     plugin = python3
-    wsgi-file = /opt/projectfiles/skitest/code/skitest.py
-    chdir = /opt/projectfiles/skitest/code/
+    wsgi-file = /opt/projectfiles/skitest.py
+    chdir = /opt/projectfiles/
     
 
 This may seem to be a very short ini file, however it actually extends the default ini file provided by the operating system. If you are interested, the defaults can be found at /etc/default/uwsgi and /usr/share/uwsgi/conf/default.ini

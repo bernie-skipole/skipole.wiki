@@ -1,5 +1,7 @@
 **Versions**
 
+4.0.7 - Developing svg icons in skis subproject, added further CDN facilities when setting labels to CDN
+
 4.0.6 - Two new widgets, also now requires Python 3.6 or later, as am going to be using f strings and depending on dictionary ordering in future.
 
 4.0.5 - form widgets have hidden fields json settable, further widgets added which can submit stored data. Folder editing with skiadmin can now copy and paste pages.
